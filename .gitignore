@@ -1,0 +1,19 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# ROS 2
+build/
+install/
+log/
+
+# Raw datasets
+*.mcap
+*.bag
+
+# Temporary files
+*.tmp
+*.bak
+.DS_Store
